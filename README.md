@@ -4,16 +4,6 @@
 
 ## My Projects
 
-### WallRice.xyz
-
-- **Description**: A web utility that allows users to colorize their wallpapers using custom or built-in color palettes.
-- **Key Features**: Offers extensive colorization settings, supports a variety of pre-built themes, and provides a real-time preview
-- **Tech Stack**: Built with Next.js and the browser's Canvas API for local image processing with Lab color space calculations.
-- **Focus**: Empowers users to personalize their wallpapers without relying on cloud processing.
-- **Website**: [WallRice.xyz](https://wallrice.xyz) - [Github](https://github.com/groovykiwi/wallrice)
-
-<img src="/wallrice.jpg" alt="Description" width="300" height="auto">
-
 ### PrivacyAlternative.com
 
 - **Description**: A website that helps users find privacy-focused alternatives to popular software and apps.
@@ -23,6 +13,16 @@
 - **Website**: [PrivacyAlternative.com](https://privacyalternative.com)
 
 <img src="/privacy-alternative.jpg" alt="Description" width="300" height="auto">
+
+### WallRice.xyz
+
+- **Description**: A web utility that allows users to colorize their wallpapers using custom or built-in color palettes.
+- **Key Features**: Offers extensive colorization settings, supports a variety of pre-built themes, and provides a real-time preview
+- **Tech Stack**: Built with Next.js and the browser's Canvas API for local image processing with Lab color space calculations.
+- **Focus**: Empowers users to personalize their wallpapers without relying on cloud processing.
+- **Website**: [WallRice.xyz](https://wallrice.xyz) - [Github](https://github.com/groovykiwi/wallrice)
+
+<img src="/wallrice.jpg" alt="Description" width="300" height="auto">
 
 ### cm-rgb-gui
 
