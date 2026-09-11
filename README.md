@@ -4,6 +4,22 @@
 
 ## My Projects
 
+### QGroundControl Attack Chain
+
+- **Description**: Multi-stage attack chain from one compromised PX4 drone to QGroundControl and the rest of the fleet. Graduate course on security of advanced networking and IoT.
+- **Key Features**: Zero-click GCS crash through MAVLink video URI injection and CVE-2025-3887. Unauthenticated PX4 flight commands. Telemetry spoofing that holds a fake hover on the operator map.
+- **Tech Stack**: MAVLink v2, QGroundControl v5.0.8, PX4 v1.15 SITL, GStreamer, GDB.
+- **Focus**: Isolated lab. Public writeup without exploit payloads.
+- **Repository**: [GitHub](https://github.com/nathanhoulamy/qgroundcontrol-attack-chain)
+
+### Bluetooth Classic Key-Size Negotiation
+
+- **Description**: Raspberry Pi 5 testbed that offers reduced Bluetooth Classic encryption key sizes on reconnect and records whether an authorized peer accepts them. University of Padova course project, with Mattia Favretto.
+- **Key Features**: Patches the onboard BCM4345C0. EarFun Air Pro 4+ (2025) rejected 15-byte and 7-byte keys. Beats Solo3 (2016) accepted both and rejected 1 byte.
+- **Tech Stack**: Raspberry Pi 5, Cypress BCM4345C0, BlueZ 5.82, HCI/LMP 5.0.
+- **Focus**: KNOB-style measurement on devices we owned. No traffic decryption.
+- **Repository**: [GitHub](https://github.com/nathanhoulamy/bluetooth-keysize-negotiation)
+
 ### PrivacyAlternative.com
 
 - **Description**: A website that helps users find privacy-focused alternatives to popular software and apps.
